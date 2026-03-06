@@ -9,10 +9,10 @@ This repository serves as a living record of my home lab builds and applied prof
 ## Projects
 
 | Project | Description | Status |
-|---------|-------------|--------|
-| [pfSense Firewall & VLAN Segmentation](./01-pfsense-firewall) | Configuring a hardware firewall with multi-zone network segmentation for security and traffic management. | *In Progress* |
+|=========|=============|========|
+| [Mobile IT Diagnostics Workstation](./01-mobile-repair-workstation) | Building a portable, multi-OS platform for on-site troubleshooting and repair. | *Planned* |
 | [ELK Stack for Centralized Logging](./02-elk-stack) | Deploying Elasticsearch, Logstash, and Kibana to aggregate and visualize logs from network devices and servers. | *Planned* |
-| [Mobile IT Diagnostics Workstation](./03-mobile-workstation) | Building a portable, multi-OS platform for on-site troubleshooting and repair. | *Planned* |
+| [pfSense Firewall & VLAN Segmentation](./03-pfsense-firewall) | Configuring a hardware firewall with multi-zone network segmentation for security and traffic management. | *In Progress* |
 
 ## Technologies & Skills Demonstrated
 
